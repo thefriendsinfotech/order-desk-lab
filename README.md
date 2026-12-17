@@ -9,3 +9,7 @@ This is a local test system. Keep the server on loopback. Only public/ is the we
 ## Test
 
 Run `python3 test.py` after setup. Tests use a temporary copy and a temporary administrator password, verify order totals and reject negative quantities. They also check conflicting stays, cancellation and access before and after login.
+
+## Review a booking with your team
+
+Use the [two-session walkthrough](https://github.com/thefriendsinfotech/studio-examples/blob/main/field-notes/cabin-booking-checks.md) to check overlapping dates and a one-off breakfast charge. See the [hospitality design brief](https://thefriendsinfotech.com/agency/hospitality.html) for guest capacity, date and pricing requirements.
